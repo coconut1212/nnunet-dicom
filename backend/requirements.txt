@@ -1,0 +1,29 @@
+# Flask and Web Framework
+Flask==3.0.0
+Flask-CORS==4.0.0
+Werkzeug==3.0.1
+
+# DICOM Processing
+pydicom==2.4.4
+SimpleITK==2.3.1
+
+# nnU-Net (install separately based on your setup)
+# See: https://github.com/MIC-DKFZ/nnUNet
+# pip install nnunetv2
+
+# Scientific Computing
+numpy==1.24.3
+scipy==1.11.4
+
+# Image Processing
+Pillow==10.1.0
+
+# Utilities
+python-dotenv==1.0.0
+
+# Note: You need to install nnU-Net separately:
+# For nnU-Net v2:
+#   pip install nnunetv2
+#
+# Or follow the official installation instructions:
+#   https://github.com/MIC-DKFZ/nnUNet
